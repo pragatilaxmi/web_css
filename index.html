@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMirror - Psychological Analysis (CSV Mode)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=Playfair+Display:wght@600;700&family=Great+Vibes&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header class="app-header">
+        <div class="theme-toggle">
+            <label class="switch">
+                <input type="checkbox" id="toggle-theme">
+                <span class="slider"></span>
+            </label>
+            <span>Dark Mode</span>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="header-section">
+                <h1>🧠 MindMirror</h1>
+                <p class="subtitle">Upload <code>categorized_watch_history.csv</code> to skip parsing and go straight to psychological analysis</p>
+            </div>
+
+            <div class="upload-section">
+                <form id="upload-form">
+                    <div class="form-group">
+                        <label for="file">Upload <code>categorized_watch_history.csv</code>:</label>
+                        <input type="file" id="file" accept=".csv" required />
+                    </div>
+                    <button type="submit" class="primary-button">Upload</button>
+                </form>
+            </div>
+
+            <div class="action-section">
+                <button id="analyze-btn" class="primary-button">Analyze Mental Health</button>
+                <div id="loader" class="loader" style="display: none;">
+                    <span class="loader-icon">⏳</span>
+                    <span class="loader-text">Processing...</span>
+                </div>
+            </div>
+
+            <div id="output" class="output-section">
+                <h2>📊 Analysis Result</h2>
+                <div class="chart-container">
+                    <!-- Chart will be inserted here -->
+                </div>
+                <div class="result-container">
+                    <pre id="result"></pre>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        <p>© 2024 MindMirror - Psychological Analysis Tool</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
